@@ -24,11 +24,12 @@ The front page, titled “THE WORLD IN ONE PAGE”, covers Sunday
    killing dozens.
 5. A cyberattack on the UK Department for Work and Pensions takes
    pension and benefits systems offline.
-6. COP31 ends with a final text that never mentions fossil fuels.
+6. US forces down unauthorised drones over a UK airbase, with Iran
+   suspected.
 
 A ticker along the bottom adds three more: a Gaza strike killing two
-MSF staff, US forces downing drones over a UK airbase, and Putin
-unveiling an advanced nuclear submarine.
+MSF staff, Putin unveiling an advanced nuclear submarine, and Mexico
+blasting a US DEA tip line.
 
 ## Run it
 
@@ -39,5 +40,5 @@ python3 main.py
 That writes `/output/entry.png`. The script uses only the Python
 standard library, never touches the network, and copies the bundled
 poster byte for byte, so repeated runs cannot drift apart. The poster
-measures 1024 by 1024 pixels and weighs 122,243 bytes, comfortably
+measures 1024 by 1024 pixels and weighs 121,211 bytes, comfortably
 inside the competition's one-megabyte ceiling.
